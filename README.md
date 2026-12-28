@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Handy 2026 logo" width="96"></p>
 <h1 align="center">Handy 2026</h1>
 <p align="center">Push-to-talk dictation that runs fully offline: press a shortcut, speak, and the transcript is pasted into whatever app you are typing in</p>
-<p align="center"><b>Handy 2026 0.10.3 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>Handy 2026 0.10.3 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Apache--2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-0.10.3-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -20,33 +22,34 @@ This page covers the Windows build: the x64 installer attached to release v0.10.
 
 ## Screenshots
 
-![Handy 0.10.3 model picker in Settings with the Change languages and Live preview buttons, Whisper and Parakeet models on this computer with size and speed columns, and the Translate tab](screenshots/handy_model_picker.jpg)
+![Handy 0.10.3 model picker in Settings with the Change languages and Live preview buttons, Whisper and Parakeet models on this computer with size and speed columns, and the Translate tab](screenshots/handy-2026-1.jpg)
 
-![Handy shortcut settings showing Shortcut Behavior on Auto with Hold, Cancel Shortcut, Microphone and Toggle, Mute While Recording options](screenshots/handy_shortcut_behavior.jpg)
+![Handy shortcut settings showing Shortcut Behavior on Auto with Hold, Cancel Shortcut, Microphone and Toggle, Mute While Recording options](screenshots/handy-2026-2.jpg)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Hold, tap or both:** The default Windows shortcut is Ctrl+Space and its behaviour defaults to hold-or-toggle: a quick tap stops and starts recording, holding records until you let go, and the Shortcut Behavior dropdown offers Auto, Hold and Toggle. Bindings are rebindable and there is a separate cancel shortcut.
-
 - **Two model families in one picker:** Settings > Models lists everything that can run locally with sizes, speed ratings and a language summary, plus a Live preview button. Whisper models cover the classic accuracy tiers; Parakeet models are the fast CPU-friendly path, including Parakeet V3 with automatic language detection and Cohere Transcribe.
-
 - **Local by default:** Audio is captured locally, trimmed by Silero VAD, decoded by transcribe-cpp on the same machine and stored in a local SQLite history database. Nothing is uploaded unless you enable post-processing, which is off by default and ships with profiles for OpenAI, Z.AI and OpenRouter.
-
 - **Transcribe files, not just the mic:** The Transcribe File button accepts recordings and long audio is chunked automatically. Results land in History next to the dictations, and a Recordings Folder button opens the working files.
-
 - **Streaming overlay and history:** A floating overlay shows text as it is being written while you speak, and the History view keeps every transcript with its timestamp so a missed paste is easy to recover.
-
 - **Dictionary, languages and translation:** A custom dictionary corrects product names and jargon, per-language settings control auto detection, and a Translate to English toggle turns dictated speech into English text. Language and model are switched straight from the picker.
-
 - **Automation hooks:** Command-line flags such as --toggle-transcription, --toggle-post-process, --cancel, --start-hidden, --no-tray and --debug drive a running instance, which is how you wire Handy into Rainmeter, AutoHotkey or a Stream Deck. Ctrl+Shift+D opens the debug panel.
-
 - **Bring your own models:** Drop Whisper GGML .bin files or GGUF models into %APPDATA%\com.pais.handy\models and restart; Handy lists them as Custom Models. Files already in the shared Hugging Face cache are picked up too.
 
-## How it works
+## What's new in 0.10.3
+
+- **Hold, tap or both**
+- **Two model families in one picker**
+- **Local by default**
+- **Transcribe files, not just the mic**
+
+## How to install
 
 1. Download Handy_0.10.3_x64-setup.exe from the v0.10.3 release on GitHub (or the 31.4 MB MSI if you deploy through Group Policy) and run it. No Python, no CUDA toolkit and no Visual C++ redistributable dance: the Tauri build is self-contained.
 2. Launch Handy and allow microphone access. The onboarding flow walks through your shortcut and model; the Windows defaults are Ctrl+Space for plain dictation and Ctrl+Shift+Space for dictation with post-processing, and shortcut behaviour starts on Auto (hold or toggle).
@@ -146,6 +149,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: handy 2026 · handy 2026 free download · handy 2026 full version · handy 2026 offline installer · handy 2026 windows 11 · handy 2026 windows 10 · handy 2026 setup · handy 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
