@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="Handy 2026 logo" width="96"></p>
 <h1 align="center">Handy 2026</h1>
 <p align="center">Push-to-talk dictation that runs fully offline: press a shortcut, speak, and the transcript is pasted into whatever app you are typing in</p>
+<p align="center"><b>Handy 2026 0.10.3 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Apache--2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -129,6 +130,14 @@ It is a bugfix release over 0.10.2 with the Cohere 2.0 model line: tray icon and
 It pastes into anything that accepts clipboard input. In RDP or VM sessions the paste travels over the shared clipboard and can lag behind Handy's clipboard restore; if the text does not arrive, it is still in History and can be copied from there.
 
 </details>
+
+<details>
+<summary>Where can I download Handy 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Handy 2026 0.10.3 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: handy 2026 free download, handy 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
