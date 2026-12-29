@@ -32,7 +32,6 @@ This page covers the Windows build: the x64 installer attached to release v0.10.
 
 ## Features
 
-
 - **Hold, tap or both:** The default Windows shortcut is Ctrl+Space and its behaviour defaults to hold-or-toggle: a quick tap stops and starts recording, holding records until you let go, and the Shortcut Behavior dropdown offers Auto, Hold and Toggle. Bindings are rebindable and there is a separate cancel shortcut.
 - **Two model families in one picker:** Settings > Models lists everything that can run locally with sizes, speed ratings and a language summary, plus a Live preview button. Whisper models cover the classic accuracy tiers; Parakeet models are the fast CPU-friendly path, including Parakeet V3 with automatic language detection and Cohere Transcribe.
 - **Local by default:** Audio is captured locally, trimmed by Silero VAD, decoded by transcribe-cpp on the same machine and stored in a local SQLite history database. Nothing is uploaded unless you enable post-processing, which is off by default and ships with profiles for OpenAI, Z.AI and OpenRouter.
@@ -141,7 +140,6 @@ Use the download button on this page — it opens the Handy 2026 0.10.3 offline 
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -149,9 +147,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_handy-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: handy 2026 · handy 2026 free download · handy 2026 full version · handy 2026 offline installer · handy 2026 windows 11 · handy 2026 windows 10 · handy 2026 setup · handy 2026 x64*
 
 ## Credits
 
