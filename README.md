@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_handy-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_handy-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Handy is an open-source desktop speech-to-text application built by CJ Pais (cjpais/Handy on GitHub, about 44.1k stars and 4.3k forks at the time of writing and repository created in February 2025). It is a single-purpose tool: you hold a keyboard shortcut, say what you need, let go, and the text lands in the field you were typing in. Everything runs on your own machine, so no audio leaves the computer.
@@ -27,7 +27,7 @@ This page covers the Windows build: the x64 installer attached to release v0.10.
 ![Handy shortcut settings showing Shortcut Behavior on Auto with Hold, Cancel Shortcut, Microphone and Toggle, Mute While Recording options](screenshots/handy-2026-2.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_handy-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_handy-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -145,7 +145,7 @@ Use the download button on this page — it opens the Handy 2026 0.10.3 offline 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_handy-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_handy-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
